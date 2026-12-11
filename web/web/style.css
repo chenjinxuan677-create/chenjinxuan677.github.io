@@ -1,0 +1,56 @@
+/* h1 {
+    color: #4b0505;
+    font-size: 56px;
+    background-color: bisque; */
+/* } */
+    .hero{
+        width: 100%;
+        height: 100vh;
+        /* 100vh：可視範圍的高度 */
+        /* background-color: #aa6161; */
+        /* background-image: url(images.jpg); */
+        /* background-repeat: no-repeat; */
+        /* background-position: center; */
+        /* background-attachment: fixed; */
+        /* bgafixed 圖片固定 */
+        /* background-size: cover; */
+        /* bgscover 會依據屏幕大小變化的背景圖 */
+
+        background: #aa6161 url(images.jpg) no-repeat fixed center/cover;
+        /* 最簡單的整合打法  一條=上面的所有 */
+}
+body{
+    margin: 0%;
+    /* m0  移除白邊 */
+}    
+    
+#dog{
+    color: rgb(15, 129, 49);
+    font-family: "WDXL Lubrifont SC", sans-serif;
+    font-weight: normal
+}
+.cat{
+    color: rgb(255, 54, 81) !important;
+}
+.fat{
+    color: 
+    rgb(129, 92, 97);
+}
+.large{
+    font-size: 68px;
+    text-align: center;
+    text-decoration: underline rgb(54, 47, 59);
+    /* 文字裝置td underline底線 overline頂線 line-through刪除線 */
+    letter-spacing: 30px;
+    line-height: 1.61;
+    /* line-height行高: 1.61倍 或者 50px */
+    text-shadow: 10px 10px 8px #aa6161;
+    /* ts陰影 第一個：橫向位移 第二個;縱向位移 第三個:模糊程度 第四個：陰影色彩 */
+    font-family: "Asimovian","WDXL Lubrifont SC", sans-serif;
+    /* 中英文混用的時候，英文“xxx”放第一，中文“xxx”放第二 */
+    font-weight: normal;
+    /* 字的粗細，看gogle fonts可以看到他有什麼粗細，bold粗 */
+}
+ /* !important 最大   都是class，下面的優先  ID>class>標籤 */
+/* 一般1rem默認=16px  0.25rem=4px ； rem的好處是只要改rem=x ，後面就可以直接跟著變動，不用一個個改*/
+/* 不能直接鏈接，要在鏈接文件的head處輸入 <link rel="stylesheet" href="輸入鏈接檔名" */
